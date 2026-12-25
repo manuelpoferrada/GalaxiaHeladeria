@@ -2,9 +2,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Heladería, pizzas y hamburguesas en Montilla | Galaxia</title>
-  <meta name="description" content="Heladería Cafetería Galaxia en Montilla (Córdoba). Helados artesanales, frozen yogurt, açaí, gofres, cafetería, pizzas, smash burgers, bocadillos y wraps. Pedidos para recoger: 957 65 23 31 y 640 32 98 72.">
-  <meta name="theme-color" content="#04103A">
-  <link rel="icon" type="image/png" href="images/image_11.png">
+  <meta name="description" content="Heladería Cafetería Galaxia en Montilla (Córdoba). Helados artesanales, frozen yogurt, açaí, gofres, cafetería, pizzas, smash burgers, bocadillos y wraps. Pedidos para recoger llamando al 957 65 23 31 o 640 32 98 72.">
+  <meta name="theme-color" content="#C80088">
+  <link rel="icon" type="image/png" href="images/logo.png">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -13,46 +13,44 @@ globalThis.tailwind.config = {
   theme: {
     extend: {
       colors: {
-        'cream-base': '#DACDAE',
-        'berry-bright': '#E85D75',
-        'galaxy-violet': '#6B4696',
+        'brand-magenta': '#C80088',
+        'brand-magenta-bright': '#E01B9F',
+        'brand-ink': '#1A1518',
         'star-gold': '#F59E0B',
-        'whatsapp': '#15803D',
-        'on-whatsapp': '#FFFFFF',
-        'light-primary': '#04103A',
+        'light-primary': '#1A1518',
         'light-on-primary': '#FFFFFF',
-        'light-primary-container': '#1B264F',
-        'light-on-primary-container': '#DDE1FF',
-        'light-secondary': '#AB2F4A',
+        'light-primary-container': '#33262E',
+        'light-on-primary-container': '#FFE2EC',
+        'light-secondary': '#9D006A',
         'light-on-secondary': '#FFFFFF',
-        'light-secondary-container': '#FFD9DC',
-        'light-on-secondary-container': '#670020',
-        'light-tertiary': '#210042',
+        'light-secondary-container': '#FFD8E7',
+        'light-on-secondary-container': '#620041',
+        'light-tertiary': '#7D22A4',
         'light-on-tertiary': '#FFFFFF',
-        'light-tertiary-container': '#391163',
-        'light-on-tertiary-container': '#EFDBFF',
+        'light-tertiary-container': '#520071',
+        'light-on-tertiary-container': '#F8D8FF',
         'light-error': '#BA1A1A',
         'light-on-error': '#FFFFFF',
         'light-error-container': '#FFDAD6',
         'light-on-error-container': '#93000A',
-        'light-background': '#FFF8F0',
-        'light-on-background': '#211B07',
-        'light-surface': '#FFF8F0',
-        'light-surface-dim': '#E6D9B9',
-        'light-surface-bright': '#FFF8F0',
+        'light-background': '#FFF8F9',
+        'light-on-background': '#22191F',
+        'light-surface': '#FFF8F9',
+        'light-surface-dim': '#E7D5DE',
+        'light-surface-bright': '#FFF8F9',
         'light-surface-container-lowest': '#FFFFFF',
-        'light-surface-container-low': '#FFF3D7',
-        'light-surface-container': '#FBEDCC',
-        'light-surface-container-high': '#F5E7C7',
-        'light-surface-container-highest': '#EFE1C2',
-        'light-on-surface': '#211B07',
-        'light-surface-variant': '#E2E1EC',
-        'light-on-surface-variant': '#45464E',
-        'light-outline': '#76767F',
-        'light-outline-variant': '#C6C5D0',
-        'light-inverse-surface': '#37301A',
-        'light-inverse-on-surface': '#FEF0CF',
-        'light-inverse-primary': '#BAC4F7',
+        'light-surface-container-low': '#FFF0F6',
+        'light-surface-container': '#FBE9F1',
+        'light-surface-container-high': '#F6E3EC',
+        'light-surface-container-highest': '#F0DEE6',
+        'light-on-surface': '#22191F',
+        'light-surface-variant': '#FCDAE6',
+        'light-on-surface-variant': '#58404A',
+        'light-outline': '#8B707B',
+        'light-outline-variant': '#DFBECA',
+        'light-inverse-surface': '#382D34',
+        'light-inverse-on-surface': '#FEECF4',
+        'light-inverse-primary': '#FFAFD4',
       },
       borderRadius: {
         'sm': '8px',
@@ -118,9 +116,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
-    html, body {
-      overflow-x: clip;
-    }
+    html, body { overflow-x: clip; }
     .material-symbols-outlined {
       display: inline-block;
       width: 1em;
@@ -148,49 +144,49 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <div class="min-h-screen flex flex-col">
 
     <!-- 1. CABECERA FIJA -->
-    <header class="sticky top-0 z-50 bg-light-primary text-light-on-primary shadow-md">
+    <header class="sticky top-0 z-50 bg-light-surface-container-lowest text-light-primary border-b border-light-outline-variant shadow-sm">
       <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg h-16 md:h-20 flex items-center justify-between gap-gutter-sm lg:gap-gutter-md">
-        <a href="#inicio" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary rounded-full pr-2">
-          <img src="images/image_11.png" alt="Logotipo de Heladería Cafetería Galaxia en Montilla" class="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover border-2 border-cream-base" decoding="async">
-          <div class="flex flex-col">
-            <span class="font-headline text-title-md text-light-on-primary leading-none" data-design-text-token="title-md">Galaxia</span>
-            <span class="font-body text-label-sm text-cream-base leading-tight" data-design-text-token="label-sm">Montilla</span>
+        <a href="#inicio" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary rounded-lg pr-2">
+          <img src="images/logo.png" alt="Logotipo oficial de Heladería Cafetería Galaxia desde 1978" class="h-12 md:h-16 w-auto object-contain rounded-md" decoding="async">
+          <div class="hidden sm:flex flex-col">
+            <span class="font-headline text-title-md text-light-primary leading-none" data-design-text-token="title-md">Galaxia</span>
+            <span class="font-body text-label-sm text-light-secondary leading-tight" data-design-text-token="label-sm">Montilla · Desde 1978</span>
           </div>
         </a>
 
         <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-md xl:gap-gutter-lg">
-          <a href="#inicio" class="whitespace-nowrap font-label text-label-lg text-light-on-primary hover:text-cream-base transition-colors duration-state-change">Inicio</a>
-          <a href="#novedades" class="whitespace-nowrap font-label text-label-lg text-light-on-primary hover:text-cream-base transition-colors duration-state-change">Novedades</a>
-          <a href="#pedidos" class="whitespace-nowrap font-label text-label-lg text-light-on-primary hover:text-cream-base transition-colors duration-state-change">Pedidos</a>
-          <a href="#opiniones" class="whitespace-nowrap font-label text-label-lg text-light-on-primary hover:text-cream-base transition-colors duration-state-change">Opiniones</a>
-          <a href="#donde-estamos" class="whitespace-nowrap font-label text-label-lg text-light-on-primary hover:text-cream-base transition-colors duration-state-change">Dónde estamos</a>
-          <a href="#carta" class="whitespace-nowrap font-label text-label-lg text-light-on-primary hover:text-cream-base transition-colors duration-state-change">Carta</a>
+          <a href="#inicio" class="whitespace-nowrap font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">Inicio</a>
+          <a href="#novedades" class="whitespace-nowrap font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">Novedades</a>
+          <a href="#pedidos" class="whitespace-nowrap font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">Pedidos</a>
+          <a href="#opiniones" class="whitespace-nowrap font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">Opiniones</a>
+          <a href="#donde-estamos" class="whitespace-nowrap font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">Dónde estamos</a>
+          <a href="#carta" class="whitespace-nowrap font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">Carta</a>
         </nav>
 
-        <div class="flex items-center gap-gutter-sm shrink-0">
-          <a href="tel:957652331" class="hidden sm:inline-flex whitespace-nowrap items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-2 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-berry-bright transition-colors duration-state-change">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="tel:957652331" class="hidden sm:inline-flex whitespace-nowrap items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md lg:px-gutter-lg py-2 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:bg-brand-magenta-bright transition-colors duration-state-change">
             <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
-            <span data-design-text-token="label-lg">Llamar</span>
+            <span data-design-text-token="label-lg">Llamar ahora</span>
           </a>
-          <a href="https://wa.me/34640329872?text=Hola%20Galaxia%2C%20quiero%20hacer%20un%20pedido%20para%20recoger" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex whitespace-nowrap items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change">
-            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
-            <span data-design-text-token="label-lg">WhatsApp</span>
-          </a>
-          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-primary-container text-light-on-primary hover:bg-light-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream-base transition-colors duration-state-change">
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change">
             <span class="material-symbols-outlined" aria-hidden="true">menu</span>
           </button>
         </div>
       </div>
 
       <!-- Menú móvil desplegable -->
-      <div id="mobile-menu-drawer" hidden class="lg:hidden max-h-[calc(100vh-4rem)] overflow-y-auto bg-light-primary-container border-t border-light-tertiary-container px-gutter-md py-gutter-md">
+      <div id="mobile-menu-drawer" hidden class="lg:hidden max-h-[calc(100vh-4rem)] overflow-y-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-md shadow-md">
         <nav aria-label="Menú móvil" class="flex flex-col gap-gutter-sm">
-          <a href="#inicio" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-on-primary hover:bg-light-tertiary-container">Inicio</a>
-          <a href="#novedades" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-on-primary hover:bg-light-tertiary-container">Novedades</a>
-          <a href="#pedidos" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-on-primary hover:bg-light-tertiary-container">Pedidos para recoger</a>
-          <a href="#opiniones" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-on-primary hover:bg-light-tertiary-container">Opiniones</a>
-          <a href="#donde-estamos" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-on-primary hover:bg-light-tertiary-container">Dónde estamos</a>
-          <a href="#carta" class="mobile-nav-link min-h-[44px] flex items-center justify-center px-gutter-md rounded-md font-label text-label-lg bg-light-secondary text-light-on-secondary hover:bg-berry-bright">Ver la carta completa</a>
+          <a href="#inicio" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-primary hover:bg-light-surface-container-low">Inicio</a>
+          <a href="#novedades" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-primary hover:bg-light-surface-container-low">Novedades</a>
+          <a href="#pedidos" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-primary hover:bg-light-surface-container-low">Pedidos para recoger</a>
+          <a href="#opiniones" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-primary hover:bg-light-surface-container-low">Opiniones</a>
+          <a href="#donde-estamos" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-primary hover:bg-light-surface-container-low">Dónde estamos</a>
+          <a href="#carta" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-md font-label text-label-lg text-light-primary hover:bg-light-surface-container-low">Ver la carta completa</a>
+          <a href="tel:957652331" class="mobile-nav-link min-h-[48px] flex items-center justify-center gap-gutter-xs px-gutter-md rounded-full font-label text-label-lg bg-light-secondary text-light-on-secondary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+            <span>Llamar ahora · 957 65 23 31</span>
+          </a>
         </nav>
       </div>
     </header>
@@ -200,43 +196,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- 2. HERO -->
       <section id="inicio" class="scroll-mt-20 md:scroll-mt-24 relative overflow-hidden bg-gradient-to-br from-light-primary via-light-primary-container to-light-tertiary-container text-light-on-primary">
         <!-- Estrellitas decorativas discretas -->
-        <svg class="pointer-events-none absolute top-6 right-8 w-20 h-20 sm:w-24 sm:h-24 text-cream-base opacity-30" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+        <svg class="pointer-events-none absolute top-6 right-8 w-24 h-24 text-light-inverse-primary opacity-35" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
           <path d="M50 5 L53 18 L66 21 L53 24 L50 37 L47 24 L34 21 L47 18 Z"></path>
           <circle cx="82" cy="48" r="2.5"></circle>
           <circle cx="20" cy="70" r="2"></circle>
           <path d="M76 76 L78 82 L84 84 L78 86 L76 92 L74 86 L68 84 L74 82 Z"></path>
         </svg>
 
-        <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl md:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+        <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl md:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div class="lg:col-span-6 flex flex-col gap-gutter-md z-10">
             <div class="inline-flex items-center gap-gutter-sm self-start max-w-full px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-primary shadow-sm">
-              <span id="open-status-dot" class="w-2.5 h-2.5 rounded-full bg-whatsapp shrink-0" aria-hidden="true"></span>
-              <span id="open-status-text" class="font-label text-label-sm leading-snug" data-design-text-token="label-sm">Calle la Corredera, 23 · Montilla</span>
+              <span id="open-status-dot" class="w-2.5 h-2.5 rounded-full bg-brand-magenta shrink-0" aria-hidden="true"></span>
+              <span id="open-status-text" class="font-label text-label-sm" data-design-text-token="label-sm">Abierto ahora · Calle la Corredera, 23</span>
             </div>
 
             <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-[28px] leading-[34px] sm:text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
               Helados, gofres y pizzas en Montilla
             </h1>
 
-            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-md sm:text-body-lg text-cream-base text-pretty max-w-prose">
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose">
               Helados artesanales, frozen yogurt, açaí, gofres recién hechos, pizzas y smash burgers para disfrutar en nuestro local o pedir para recoger sin esperas.
             </p>
 
-            <div class="flex flex-col sm:flex-row sm:flex-wrap gap-gutter-sm sm:gap-gutter-md pt-gutter-xs">
-              <a href="#carta" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-3.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-lg hover:bg-berry-bright active:scale-[0.98] transition-transform duration-state-change ease-state-change">
-                <span class="material-symbols-outlined" aria-hidden="true">restaurant_menu</span>
-                <span data-design-text-token="label-lg">Ver la carta</span>
+            <div class="flex flex-col sm:flex-row gap-gutter-md pt-gutter-xs">
+              <a href="tel:957652331" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-3.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-lg hover:bg-brand-magenta-bright active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Llamar ahora</span>
               </a>
-              <a href="#pedidos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-3.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-md hover:bg-light-surface-container-low active:scale-[0.98] transition-transform duration-state-change ease-state-change">
-                <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">shopping_bag</span>
-                <span data-design-text-token="label-lg">Pedir para recoger</span>
+              <a href="#carta" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-3.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-md hover:bg-light-surface-container-low active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">restaurant_menu</span>
+                <span data-design-text-token="label-lg">Ver la carta</span>
               </a>
             </div>
           </div>
 
           <div class="lg:col-span-6 relative">
-            <div class="rounded-xl overflow-hidden shadow-2xl border-4 border-cream-base/30 aspect-video bg-light-primary-container">
-              <img src="images/image_1.png" alt="Mesa con helados artesanales en cucurucho, gofre recién hecho con chocolate y fresas, y pizza artesanal de Heladería Cafetería Galaxia en Montilla" class="w-full h-full object-cover" decoding="async" fetchpriority="high">
+            <div class="rounded-xl overflow-hidden shadow-2xl border-4 border-brand-magenta/40 aspect-video bg-light-primary-container">
+              <img src="images/image_1.png" decoding="async" fetchpriority="high" alt="Mesa con helados artesanales en cucurucho, gofre recién hecho con chocolate y fresas, y pizza artesanal de Heladería Cafetería Galaxia en Montilla" class="w-full h-full object-cover">
             </div>
           </div>
         </div>
@@ -392,7 +388,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Cafetería y batidos</h3>
                 <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cafés de especialidad, batidos helados y desayunos o meriendas en Montilla.</p>
               </div>
-              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container shrink-0">
+              <span class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container shrink-0">
                 <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </span>
             </div>
@@ -432,7 +428,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
               </div>
               <div class="px-gutter-lg pb-gutter-lg">
-                <a href="#pedidos" class="w-full inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-2.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-berry-bright transition-colors">
+                <a href="#pedidos" class="w-full inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-2.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-brand-magenta-bright transition-colors">
                   <span>Pedir para recoger</span>
                 </a>
               </div>
@@ -451,7 +447,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
               </div>
               <div class="px-gutter-lg pb-gutter-lg">
-                <a href="#pedidos" class="w-full inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-2.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-berry-bright transition-colors">
+                <a href="#pedidos" class="w-full inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-2.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-brand-magenta-bright transition-colors">
                   <span>Pedir para recoger</span>
                 </a>
               </div>
@@ -470,7 +466,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
               </div>
               <div class="px-gutter-lg pb-gutter-lg">
-                <a href="#pedidos" class="w-full inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-2.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-berry-bright transition-colors">
+                <a href="#pedidos" class="w-full inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-2.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-brand-magenta-bright transition-colors">
                   <span>Pedir para recoger</span>
                 </a>
               </div>
@@ -503,7 +499,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg">
           <div class="text-center max-w-2xl mx-auto mb-gutter-xl">
             <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary" data-design-text-token="headline-lg">Pedidos para recoger sin esperas</h2>
-            <p class="font-body text-body-lg text-cream-base mt-2" data-design-text-token="body-lg">Preparamos tu pedido al momento para que solo tengas que pasar por Calle la Corredera, 23 y llevártelo.</p>
+            <p class="font-body text-body-lg text-light-on-primary-container mt-2" data-design-text-token="body-lg">Preparamos tu pedido al momento para que solo tengas que pasar por Calle la Corredera, 23 y llevártelo.</p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg mb-gutter-xl">
@@ -515,8 +511,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <div class="bg-light-surface-container-lowest text-light-on-surface rounded-xl p-gutter-lg shadow-md flex flex-col items-start gap-gutter-sm">
               <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container font-headline text-title-lg">2</span>
-              <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Llama o escribe por WhatsApp</h3>
-              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Dinos qué quieres y a qué hora vienes. Te confirmamos al instante.</p>
+              <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Llámanos por teléfono</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Dinos qué quieres y a qué hora vienes. Te confirmamos tu pedido al instante.</p>
             </div>
 
             <div class="bg-light-surface-container-lowest text-light-on-surface rounded-xl p-gutter-lg shadow-md flex flex-col items-start gap-gutter-sm">
@@ -527,17 +523,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-gutter-md">
-            <a href="tel:957652331" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl py-3.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-lg hover:bg-berry-bright transition-colors whitespace-nowrap">
+            <a href="tel:957652331" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl py-3.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-lg hover:bg-brand-magenta-bright transition-colors">
               <span class="material-symbols-outlined" aria-hidden="true">call</span>
-              <span>Llamar al 957 65 23 31</span>
+              <span>Llamar ahora · 957 65 23 31</span>
             </a>
-            <a href="tel:640329872" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl py-3.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-lg hover:bg-light-surface-container-low transition-colors whitespace-nowrap">
+            <a href="tel:640329872" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl py-3.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-lg hover:bg-light-surface-container-low transition-colors">
               <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">smartphone</span>
               <span>Llamar al 640 32 98 72</span>
-            </a>
-            <a href="https://wa.me/34640329872?text=Hola%20Galaxia%2C%20quiero%20hacer%20un%20pedido%20para%20recoger" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-xl py-3.5 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg shadow-lg hover:opacity-95 transition-opacity whitespace-nowrap">
-              <span class="material-symbols-outlined" aria-hidden="true">chat</span>
-              <span>Pedir por WhatsApp</span>
             </a>
           </div>
         </div>
@@ -554,7 +546,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-design-text-token="headline-lg">Lo que opinan en Montilla</h2>
             <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Reseñas reales y valoraciones de clientes (módulo preparado para ampliar con tus reseñas destacadas).</p>
           </div>
-          <a href="https://www.google.com/search?q=Heladeria+Cafeteria+Galaxia+Montilla+opiniones" target="_blank" rel="noopener noreferrer" class="w-full md:w-auto inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors shrink-0">
+          <a href="https://www.google.com/search?q=Heladeria+Cafeteria+Galaxia+Montilla+opiniones" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors shrink-0 w-full md:w-auto">
             <span class="material-symbols-outlined text-[18px]" aria-hidden="true">rate_review</span>
             <span>Déjanos tu opinión en Google</span>
           </a>
@@ -628,7 +620,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </a>
           </div>
 
-          <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-sm sm:gap-gutter-md">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
             <figure class="col-span-2 row-span-2 aspect-[4/3] md:aspect-auto md:h-full group rounded-xl overflow-hidden shadow-md bg-light-surface-container-lowest">
               <img src="images/image_10.png" alt="Fachada y terraza de Heladería Cafetería Galaxia en Montilla" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover" loading="lazy" decoding="async">
             </figure>
@@ -650,43 +642,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- 9. DÓNDE ESTAMOS Y HORARIO -->
       <section id="donde-estamos" class="scroll-mt-20 md:scroll-mt-24 max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl md:py-section">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-stretch">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
           <div class="lg:col-span-6 bg-light-surface-container-lowest rounded-xl p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-between gap-gutter-lg">
             <div>
               <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-design-text-token="headline-lg">Dónde estamos y horario</h2>
-              <p class="font-body text-body-md sm:text-body-lg text-light-on-surface mt-2 flex items-start sm:items-center gap-gutter-xs" data-design-text-token="body-lg">
-                <span class="material-symbols-outlined text-light-secondary shrink-0 mt-0.5 sm:mt-0" aria-hidden="true">location_on</span>
+              <p class="font-body text-body-lg text-light-on-surface mt-2 flex items-center gap-gutter-xs" data-design-text-token="body-lg">
+                <span class="material-symbols-outlined text-light-secondary shrink-0" aria-hidden="true">location_on</span>
                 <span>Calle la Corredera, 23, 14550 Montilla (Córdoba)</span>
               </p>
 
               <div class="mt-gutter-lg">
                 <h3 class="font-title text-title-md text-light-primary mb-gutter-sm" data-design-text-token="title-md">Horario habitual</h3>
                 <dl class="grid grid-cols-1 gap-y-1 font-body text-body-md">
-                  <div class="flex flex-wrap justify-between items-baseline gap-x-4 py-1.5 border-b border-light-surface-container">
+                  <div class="flex justify-between py-1.5 border-b border-light-surface-container">
                     <dt class="text-light-on-surface-variant">Lunes</dt>
                     <dd class="text-light-primary font-semibold tabular-nums whitespace-nowrap">10:00–14:00 · 17:00–21:00</dd>
                   </div>
-                  <div class="flex flex-wrap justify-between items-baseline gap-x-4 py-1.5 border-b border-light-surface-container">
+                  <div class="flex justify-between py-1.5 border-b border-light-surface-container">
                     <dt class="text-light-on-surface-variant">Martes</dt>
                     <dd class="text-light-primary font-semibold tabular-nums whitespace-nowrap">12:00–23:30</dd>
                   </div>
-                  <div class="flex flex-wrap justify-between items-baseline gap-x-4 py-1.5 border-b border-light-surface-container">
+                  <div class="flex justify-between py-1.5 border-b border-light-surface-container">
                     <dt class="text-light-on-surface-variant">Miércoles</dt>
                     <dd class="text-light-secondary font-semibold">Cerrado</dd>
                   </div>
-                  <div class="flex flex-wrap justify-between items-baseline gap-x-4 py-1.5 border-b border-light-surface-container">
+                  <div class="flex justify-between py-1.5 border-b border-light-surface-container">
                     <dt class="text-light-on-surface-variant">Jueves</dt>
                     <dd class="text-light-primary font-semibold tabular-nums whitespace-nowrap">10:00–14:00 · 17:00–21:00</dd>
                   </div>
-                  <div class="flex flex-wrap justify-between items-baseline gap-x-4 py-1.5 border-b border-light-surface-container">
+                  <div class="flex justify-between py-1.5 border-b border-light-surface-container">
                     <dt class="text-light-on-surface-variant">Viernes</dt>
                     <dd class="text-light-primary font-semibold tabular-nums whitespace-nowrap">10:00–14:00 · 17:00–01:00</dd>
                   </div>
-                  <div class="flex flex-wrap justify-between items-baseline gap-x-4 py-1.5 border-b border-light-surface-container">
+                  <div class="flex justify-between py-1.5 border-b border-light-surface-container">
                     <dt class="text-light-on-surface-variant">Sábado</dt>
                     <dd class="text-light-primary font-semibold tabular-nums whitespace-nowrap">10:00–14:00 · 17:00–01:00</dd>
                   </div>
-                  <div class="flex flex-wrap justify-between items-baseline gap-x-4 py-1.5 border-b border-light-surface-container">
+                  <div class="flex justify-between py-1.5 border-b border-light-surface-container">
                     <dt class="text-light-on-surface-variant">Domingo</dt>
                     <dd class="text-light-primary font-semibold tabular-nums whitespace-nowrap">17:00–00:00</dd>
                   </div>
@@ -695,15 +687,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <div class="flex flex-wrap gap-gutter-sm pt-2">
-              <a href="https://maps.google.com/?q=Heladeria+Cafeteria+Galaxia+Calle+la+Corredera+23+Montilla" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-lg py-3 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-berry-bright transition-colors whitespace-nowrap">
+              <a href="https://maps.google.com/?q=Heladeria+Cafeteria+Galaxia+Calle+la+Corredera+23+Montilla" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-lg py-3 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-brand-magenta-bright transition-colors">
                 <span class="material-symbols-outlined" aria-hidden="true">directions</span>
                 <span>Cómo llegar</span>
               </a>
-              <a href="tel:957652331" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-3 rounded-full bg-light-surface-container text-light-primary font-label text-label-lg hover:bg-light-surface-container-high transition-colors whitespace-nowrap">
+              <a href="tel:957652331" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-3 rounded-full bg-light-surface-container text-light-primary font-label text-label-lg hover:bg-light-surface-container-high transition-colors">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
                 <span>957 65 23 31</span>
               </a>
-              <a href="tel:640329872" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-3 rounded-full bg-light-surface-container text-light-primary font-label text-label-lg hover:bg-light-surface-container-high transition-colors whitespace-nowrap">
+              <a href="tel:640329872" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-3 rounded-full bg-light-surface-container text-light-primary font-label text-label-lg hover:bg-light-surface-container-high transition-colors">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">smartphone</span>
                 <span>640 32 98 72</span>
               </a>
@@ -713,11 +705,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="lg:col-span-6 rounded-xl overflow-hidden shadow-md bg-light-surface-container relative aspect-[4/3] lg:aspect-auto lg:min-h-[380px]">
             <img src="images/image_10.png" alt="Ubicación de Heladería Cafetería Galaxia en Calle la Corredera, 23, Montilla" class="absolute inset-0 w-full h-full object-cover" loading="lazy" decoding="async">
             <div class="absolute inset-x-3 bottom-3 sm:inset-x-4 sm:bottom-4 bg-light-surface-container-lowest/95 backdrop-blur-sm rounded-lg p-gutter-sm sm:p-gutter-md shadow-lg flex items-center justify-between gap-gutter-sm sm:gap-gutter-md">
-              <div class="min-w-0">
-                <p class="font-title text-title-md text-light-primary truncate">Centro de Montilla · Calle la Corredera, 23</p>
-                <p class="font-body text-label-sm sm:text-body-md text-light-on-surface-variant">A un paso del centro comercial y peatonal</p>
+              <div>
+                <p class="font-title text-title-md text-light-primary">Centro de Montilla · Calle la Corredera, 23</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">A un paso del centro comercial y peatonal</p>
               </div>
-              <a href="https://maps.google.com/?q=Heladeria+Cafeteria+Galaxia+Calle+la+Corredera+23+Montilla" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-light-secondary text-light-on-secondary shrink-0 hover:bg-berry-bright transition-colors" aria-label="Abrir mapa de Montilla en Google Maps">
+              <a href="https://maps.google.com/?q=Heladeria+Cafeteria+Galaxia+Calle+la+Corredera+23+Montilla" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-secondary text-light-on-secondary shrink-0" aria-label="Abrir mapa de Montilla en Google Maps">
                 <span class="material-symbols-outlined" aria-hidden="true">map</span>
               </a>
             </div>
@@ -750,12 +742,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-design-text-token="headline-lg">La carta completa</h2>
             <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Carta Galaxia (octubre 2026). Busca cualquier plato o filtra por categoría.</p>
           </div>
-          <div class="flex flex-col sm:flex-row sm:flex-wrap gap-gutter-sm">
-            <a href="https://heladeriagalaxia.com/wp-content/uploads/2026/09/carta-galaxia-oct26-1.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-lg py-2.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:bg-berry-bright transition-colors whitespace-nowrap">
+          <div class="flex flex-wrap gap-gutter-sm">
+            <a href="https://heladeriagalaxia.com/wp-content/uploads/2026/09/carta-galaxia-oct26-1.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-lg py-2.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:bg-brand-magenta-bright transition-colors">
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
               <span>Descargar carta (PDF)</span>
             </a>
-            <a href="https://heladeriagalaxia.com/wp-content/uploads/2026/09/carta_alergenos_galaxia_octubre-2026.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container transition-colors whitespace-nowrap">
+            <a href="https://heladeriagalaxia.com/wp-content/uploads/2026/09/carta_alergenos_galaxia_octubre-2026.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container transition-colors">
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
               <span>Carta de alérgenos (PDF)</span>
             </a>
@@ -767,7 +759,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
             <form id="menu-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full max-w-xl bg-light-surface-container-lowest rounded-full shadow-sm border border-light-outline-variant focus-within:ring-2 focus-within:ring-light-primary">
               <input id="menu-search-input" type="search" aria-label="Buscar plato en la carta" placeholder="Buscar helado, gofre, smash, pizza, wrap..." class="w-full min-h-[48px] pl-gutter-lg pr-12 py-3 rounded-full bg-transparent border-none font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
-              <button type="submit" aria-label="Buscar" class="inline-flex items-center justify-center w-11 h-11 mr-1 rounded-full bg-light-secondary text-light-on-secondary hover:bg-berry-bright transition-colors">
+              <button type="submit" aria-label="Buscar" class="inline-flex items-center justify-center w-11 h-11 mr-1 rounded-full bg-light-secondary text-light-on-secondary hover:bg-brand-magenta-bright transition-colors">
                 <span class="material-symbols-outlined" aria-hidden="true">search</span>
               </button>
             </form>
@@ -1010,9 +1002,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </p>
 
         <div class="mt-gutter-xl text-center">
-          <a href="#pedidos" class="inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-3.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-md hover:bg-berry-bright transition-colors">
+          <a href="tel:957652331" class="inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-3.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-md hover:bg-brand-magenta-bright transition-colors">
             <span class="material-symbols-outlined" aria-hidden="true">call</span>
-            <span>¿Ya sabes qué pedir? Llama para recoger</span>
+            <span>¿Ya sabes qué pedir? Llamar ahora</span>
           </a>
         </div>
       </section>
@@ -1023,52 +1015,48 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <footer class="bg-light-primary text-light-on-primary pt-gutter-xl pb-gutter-lg border-t border-light-primary-container">
       <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-start pb-gutter-lg border-b border-light-primary-container">
         <div class="flex items-center gap-gutter-sm">
-          <img src="images/image_11.png" alt="Heladería Cafetería Galaxia Montilla" class="w-12 h-12 rounded-full object-cover border border-cream-base" loading="lazy" decoding="async">
+          <img src="images/logo.png" alt="Logotipo oficial de Heladería Cafetería Galaxia Montilla" class="w-16 h-16 rounded-lg object-contain bg-light-surface-container-lowest p-1 shrink-0" loading="lazy" decoding="async">
           <div>
             <p class="font-headline text-title-lg text-light-on-primary">Heladería Cafetería Galaxia</p>
-            <p class="font-body text-body-md text-cream-base">Calle la Corredera, 23 · 14550 Montilla (Córdoba)</p>
+            <p class="font-body text-body-md text-light-on-primary-container">Calle la Corredera, 23 · 14550 Montilla (Córdoba)</p>
           </div>
         </div>
 
         <div class="flex flex-col gap-gutter-xs font-body text-body-md">
           <p class="font-title text-title-md text-light-on-primary">Pedidos para recoger</p>
-          <a href="tel:957652331" class="text-cream-base hover:text-light-on-primary">Teléfono fijo: 957 65 23 31</a>
-          <a href="tel:640329872" class="text-cream-base hover:text-light-on-primary">Móvil / WhatsApp: 640 32 98 72</a>
+          <a href="tel:957652331" class="text-light-on-primary-container hover:text-light-on-primary">Teléfono fijo: 957 65 23 31</a>
+          <a href="tel:640329872" class="text-light-on-primary-container hover:text-light-on-primary">Teléfono móvil: 640 32 98 72</a>
         </div>
 
         <div class="flex flex-col gap-gutter-xs font-body text-body-md">
           <p class="font-title text-title-md text-light-on-primary">Redes y legal</p>
-          <a href="https://www.facebook.com/heladeriagalaxia" target="_blank" rel="noopener noreferrer" class="text-cream-base hover:text-light-on-primary">Facebook oficial</a>
-          <a href="#carta" class="text-cream-base hover:text-light-on-primary">Aviso de cookies y política de privacidad</a>
+          <a href="https://www.facebook.com/heladeriagalaxia" target="_blank" rel="noopener noreferrer" class="text-light-on-primary-container hover:text-light-on-primary">Facebook oficial</a>
+          <a href="#carta" class="text-light-on-primary-container hover:text-light-on-primary">Aviso de cookies y política de privacidad</a>
         </div>
       </div>
 
-      <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg pt-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left font-body text-label-sm text-cream-base">
+      <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-lg pt-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left font-body text-label-sm text-light-on-primary-container">
         <p>© 2026 Heladería Cafetería Galaxia Montilla. Todos los derechos reservados.</p>
         <p>Política de privacidad · Aviso de cookies</p>
       </div>
     </footer>
 
     <!-- BARRA INFERIOR FIJA EN MÓVIL -->
-    <nav aria-label="Acciones rápidas móviles" class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-light-primary text-light-on-primary border-t border-light-primary-container shadow-2xl px-gutter-sm py-2 grid grid-cols-3 gap-gutter-xs">
-      <a href="tel:957652331" class="flex flex-col items-center justify-center min-h-[48px] rounded-lg bg-light-secondary text-light-on-secondary font-label text-label-sm py-1">
+    <nav aria-label="Acciones rápidas móviles" class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-light-primary text-light-on-primary border-t border-light-primary-container shadow-2xl px-gutter-sm py-2 grid grid-cols-2 gap-gutter-sm">
+      <a href="tel:957652331" class="flex items-center justify-center gap-gutter-xs min-h-[48px] rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg py-1">
         <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
-        <span>Llamar</span>
+        <span>Llamar ahora</span>
       </a>
-      <a href="https://wa.me/34640329872?text=Hola%20Galaxia%2C%20quiero%20hacer%20un%20pedido%20para%20recoger" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center min-h-[48px] rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-sm py-1">
-        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
-        <span>WhatsApp</span>
-      </a>
-      <a href="https://maps.google.com/?q=Heladeria+Cafeteria+Galaxia+Calle+la+Corredera+23+Montilla" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center min-h-[48px] rounded-lg bg-light-primary-container text-light-on-primary font-label text-label-sm py-1">
+      <a href="https://maps.google.com/?q=Heladeria+Cafeteria+Galaxia+Calle+la+Corredera+23+Montilla" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-gutter-xs min-h-[48px] rounded-full bg-light-primary-container text-light-on-primary font-label text-label-lg py-1">
         <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
         <span>Cómo llegar</span>
       </a>
     </nav>
 
-    <!-- BOTÓN FLOTANTE WHATSAPP EN ESCRITORIO -->
-    <a href="https://wa.me/34640329872?text=Hola%20Galaxia%2C%20quiero%20hacer%20un%20pedido%20para%20recoger" target="_blank" rel="noopener noreferrer" aria-label="Pedir por WhatsApp" class="hidden md:inline-flex items-center justify-center gap-gutter-xs fixed bottom-5 right-5 z-40 h-14 w-14 xl:h-auto xl:w-auto xl:min-h-[52px] p-3 xl:px-gutter-lg xl:py-3 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg shadow-2xl hover:scale-105 transition-transform duration-state-change">
-      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chat</span>
-      <span class="hidden xl:inline">Pedir por WhatsApp</span>
+    <!-- BOTÓN FLOTANTE DE LLAMADA EN ESCRITORIO -->
+    <a href="tel:957652331" aria-label="Llamar ahora al 957 65 23 31" class="hidden md:inline-flex items-center justify-center gap-gutter-xs fixed bottom-5 right-5 z-40 h-14 w-14 xl:h-auto xl:w-auto xl:min-h-[52px] p-3 xl:px-gutter-lg xl:py-3 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-2xl hover:bg-brand-magenta-bright hover:scale-105 transition-transform duration-state-change">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">call</span>
+      <span class="hidden xl:inline">Llamar ahora</span>
     </a>
 
   </div>
@@ -1092,32 +1080,29 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           parts.forEach(function (p) { map[p.type] = p.value; });
           var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
           var day = dayMap[map.weekday];
-          var h = parseInt(map.hour, 10) % 24;
-          var m = parseInt(map.minute, 10);
-          var mins = h * 60 + m;
-          // [inicioMin, finMin] en minutos desde 00:00 (fin > 1440 = madrugada del día siguiente)
+          var mins = (parseInt(map.hour, 10) % 24) * 60 + parseInt(map.minute, 10);
           var schedule = {
-            0: [[1020, 1440]],                   // Domingo: 17:00-00:00
-            1: [[600, 840], [1020, 1260]],       // Lunes: 10:00-14:00, 17:00-21:00
-            2: [[720, 1410]],                    // Martes: 12:00-23:30
-            3: [],                               // Miércoles: Cerrado
-            4: [[600, 840], [1020, 1260]],       // Jueves: 10:00-14:00, 17:00-21:00
-            5: [[600, 840], [1020, 1500]],       // Viernes: 10:00-14:00, 17:00-01:00
-            6: [[600, 840], [1020, 1500]]        // Sábado: 10:00-14:00, 17:00-01:00
+            0: [[1020, 1440]],
+            1: [[600, 840], [1020, 1260]],
+            2: [[720, 1410]],
+            3: [],
+            4: [[600, 840], [1020, 1260]],
+            5: [[600, 840], [1020, 1500]],
+            6: [[600, 840], [1020, 1500]]
           };
           var prevDay = (day + 6) % 7;
-          var isOpen = (schedule[day] || []).some(function (slot) {
-            return mins >= slot[0] && mins < slot[1];
-          }) || (schedule[prevDay] || []).some(function (slot) {
-            return slot[1] > 1440 && mins < (slot[1] - 1440);
+          var isOpen = (schedule[day] || []).some(function (s) {
+            return mins >= s[0] && mins < s[1];
+          }) || (schedule[prevDay] || []).some(function (s) {
+            return s[1] > 1440 && mins < (s[1] - 1440);
           });
           if (isOpen) {
-            statusDot.classList.remove('bg-light-secondary');
-            statusDot.classList.add('bg-whatsapp');
+            statusDot.classList.remove('bg-brand-magenta');
+            statusDot.classList.add('bg-emerald-600');
             statusText.textContent = 'Abierto ahora · Calle la Corredera, 23';
           } else {
-            statusDot.classList.remove('bg-whatsapp');
-            statusDot.classList.add('bg-light-secondary');
+            statusDot.classList.remove('bg-emerald-600');
+            statusDot.classList.add('bg-brand-magenta');
             statusText.textContent = 'Cerrado ahora · Calle la Corredera, 23';
           }
         } catch (err) {
